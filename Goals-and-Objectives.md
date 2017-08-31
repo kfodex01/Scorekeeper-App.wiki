@@ -48,6 +48,10 @@ The main screen needs to display a scrollable list of transactions the user has 
 
 An edit icon will be added to the scrollable transactions. When pressing this icon, the user is sent to the same activity as the new transaction objective did. The difference will be that the title will say “Edit Transaction” and the text box will already be populated with the current data. Once the user hits commit, the transaction will be updated and the user is sent back to the main screen with the corrected transaction and total cash displayed.
 
+**Update:** This objective was changed. Instead of adding an icon for editing, it was decided that it was easier for users to simply click on the transaction to edit it.
+
 # Delete Transaction
 
 The user needs to be able to delete a transaction if needed. To do this, a delete icon will be added to the scrollable list of transactions. When the user presses this icon, a popup message asks the user to commit this action. Once it is approved, the transaction is deleted and the total cash is corrected.
+
+**Update:** This objective was changed. Instead of adding an icon for deleting, it was decided that it was easier to instruct users to simply leave the amount field blank to remove the transaction.
